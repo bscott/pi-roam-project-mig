@@ -1,0 +1,46 @@
+import { migration } from "./plugin.ts";
+export const messages = migration.messages({
+	en: {
+		title: "Migrate project…",
+		failure: (reason: string) => reason,
+		heading: (name: string) => `Migrate ${name}`,
+		loading: "Reading project settings…",
+		denied: "You need to be a project editor.",
+		noFolder: "Set a project start folder before migrating.",
+		noMachine: "No other machine is available to you and new sessions here.",
+		from: "From",
+		to: "To",
+		machine: "Destination machine",
+		folder: "Destination folder",
+		method: "Action",
+		name: "New project name",
+		move: "Move",
+		copy: "Copy",
+		rebind: "Rebind",
+		moveHint: "Copy files to a new folder, then switch this project. The original folder stays in place.",
+		copyHint:
+			"Create a sibling project with a new copy of the files. Sessions and project settings stay with the original.",
+		rebindHint: "Switch to an existing folder without checking its contents. Nothing will be copied.",
+		sessions: "Move matching sessions",
+		sessionHint: "Only editable sessions working in the project root. Independent subagent locations stay put.",
+		ignored: "Include Git-ignored files",
+		ignoreHint: "Common secret names and local dependencies are still excluded.",
+		pathHint: "The parent must exist. Use a full path or ~/folder.",
+		preview: "Preview migration",
+		back: "Back",
+		close: "Done",
+		scanning: "Checking files, access and sessions…",
+		running: "Migrating… Keep this window open until it finishes.",
+		complete:
+			"Migration complete. The source folder is unchanged. Restart terminals and rebuild local dependencies as needed.",
+		summary: (files: number, size: string, excluded: number) =>
+			`${files} ${files === 1 ? "file" : "files"} · ${size} · ${excluded} excluded (a directory counts once)`,
+		switched: (moved: number, skipped: number) =>
+			`${moved} ${moved === 1 ? "session" : "sessions"} to move · ${skipped} staying in place`,
+		trust: "I trust this destination with the included files. They may contain secrets.",
+		git: "Includes .git, history, local config and hooks. They can contain credentials or executable code.",
+		caution: "Stop terminals, dev servers and other writers first. Only use trusted projects and machines.",
+		check: "I checked that the destination contains the correct project.",
+		failureHint: "Check the destination before retrying. No folders are automatically removed.",
+	},
+});

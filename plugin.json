@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "bscott.migrate",
+	"title": "Project Migration",
+	"version": "0.1.0",
+	"description": "Move, copy or rebind Coding projects between machines on one Pi Roam server.",
+	"requires": ["pi.coding", "pi.sessions", "pi.environments", "pi.things", "pi.harness"]
+}

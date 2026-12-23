@@ -1,0 +1,21 @@
+.route {
+	display: grid;
+	grid-template-columns: 4em minmax(0, 1fr);
+	gap: var(--semantic-dimension-space-gap-medium);
+	align-items: baseline;
+	overflow-wrap: anywhere;
+}
+.route span,
+.names,
+.route code {
+	color: var(--semantic-color-text-secondary);
+}
+.route code {
+	display: block;
+	font-size: 0.9em;
+}
+.names {
+	max-height: 6rem;
+	overflow: auto;
+	overflow-wrap: anywhere;
+}

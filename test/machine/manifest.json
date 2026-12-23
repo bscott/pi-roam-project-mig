@@ -1,0 +1,7 @@
+{
+	"name": "test.peer",
+	"version": "0.1.0",
+	"title": "Test peer",
+	"description": "A second machine on the temporary test server.",
+	"requires": ["pi.environments"]
+}
